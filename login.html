@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papu's Grill</title>
+    <script src="js/script_cliente.js"></script>
+    <script src="js/script_admin.js"></script>
+
+    <!-- BOOTSTRAP DARK THEME -->
+    <link href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/darkly/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- Enlace al CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Iconos Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!--ENCABEZADO-->
+    <header>
+        <!-- Checkbox y botón hamburguesa -->
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">
+            <i class="fa-solid fa-bars"></i>
+        </label>
+
+        <!-- LOGO -->
+        <div class="header-left">
+            <div class="logo">
+                <img src="image/Papu's.png" alt="Papu's Logo" width="180" height="80">
+            </div>
+        </div>
+
+        <!-- BOTÓN CASA (solo visible en escritorio) -->
+        <div class="boton_regresar">
+            <a href="index.html"><i class="fa-solid fa-house"></i></a>
+        </div>
+
+        <!-- MENÚ PRINCIPAL -->
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="about.html">Nosotros</a></li>
+                <li><a href="pedidos.html">Pedidos</a></li>
+                <li><a href="reseña.html">Reseñas</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- LOGIN Section -->
+    <section class="login-section py-5" id="loginID">
+        <div class="container">
+            <div class="row justify-content-center align-items-center">
+                <div class="col-md-5 col-lg-4">
+
+                    <div class="card shadow-lg border-0 rounded-4">
+                        <div class="card-body p-4">
+
+                            <div class="text-center mb-4">
+                                <img src="image/Papu's.png" alt="Papu's Grill" width="120" class="mb-3">
+                                <h3 class="fw-bold">Bienvenido</h3>
+                                <p class="text-muted">Inicia sesión para continuar</p>
+                            </div>
+
+                            <form id="formLogin">
+
+                                <div class="mb-3">
+                                    <label class="form-label">Correo electrónico</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text">
+                                            <i class="fa-solid fa-envelope"></i>
+                                        </span>
+                                        <input type="email" id="loginEmail" class="form-control"
+                                            placeholder="correo@ejemplo.com" required>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Contraseña</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text">
+                                            <i class="fa-solid fa-lock"></i>
+                                        </span>
+                                        <input type="password" id="loginPass" class="form-control"
+                                            placeholder="********" required>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-danger w-100 py-2 fw-semibold">
+                                    <i class="fa-solid fa-right-to-bracket me-2"></i>
+                                    Iniciar Sesión
+                                </button>
+
+                                <div class="text-center mt-4">
+                                    <p class="mb-1">
+                                        <a href="recuperar.html" class="link-light">
+                                            ¿Olvidaste tu contraseña?
+                                        </a>
+                                    </p>
+                                    <p>
+                                        ¿No tienes cuenta?
+                                        <a href="registrar.html" class="link-warning fw-semibold">
+                                            Regístrate aquí
+                                        </a>
+                                    </p>
+                                </div>
+
+                            </form>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  PIE DE PÁGINA  -->
+    <footer class="footer">
+
+        <!-- LINEA DIVISORA  -->
+
+        <p>&copy; 2025 Papu's Grill. Todos los derechos reservados.</p>
+
+    </footer>
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papu's Grill - Panel Administrador</title>
+
+    <link rel="stylesheet" href="css/dashboard_admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <script src="js/script_admin.js" defer></script>
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo-admin">
+            <img src="image/Papu's.png" alt="Logo Papu's">
+            <h3 id="nombreSidebar">Administrador</h3>
+        </div>
+
+        <ul class="menu">
+            <li class="active">
+                <a href="dashboard_admin.html">
+                    <i class="fa-solid fa-chart-line"></i> Dashboard
+                </a>
+            </li>
+
+            <li><a href="pedidos_admin.html"><i class="fa-solid fa-burger"></i> Pedidos</a></li>
+            <li><a href="reservas_admin.html"><i class="fa-solid fa-calendar-check"></i> Reservas</a></li>
+            <li><a href="clientes_admin.html"><i class="fa-solid fa-users"></i> Clientes</a></li>
+            <li><a href="resenas_admin.html"><i class="fa-solid fa-star"></i> Reseñas</a></li>
+            <li><a href="configuracion_admin.html"><i class="fa-solid fa-gear"></i> Configuración</a></li>
+        </ul>
+
+        <button id="btnCerrarSesion" class="logout-btn">
+            <i class="fa-solid fa-right-from-bracket"></i> Cerrar sesión
+        </button>
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <header class="admin-header">
+            <h1>Panel de Administración</h1>
+            <p id="adminNombre">Bienvenido, Administrador</p>
+        </header>
+
+        <section class="cards">
+
+            <a href="pedidos_admin.html" class="card">
+                <i class="fa-solid fa-burger"></i>
+                <h3>Pedidos Hoy</h3>
+                <p id="numPedidos">12</p>
+            </a>
+
+            <a href="reservas_admin.html" class="card">
+                <i class="fa-solid fa-calendar-check"></i>
+                <h3>Reservas Hoy</h3>
+                <p id="numReservas">3</p>
+            </a>
+
+            <a href="clientes_admin.html" class="card">
+                <i class="fa-solid fa-users"></i>
+                <h3>Clientes Activos</h3>
+                <p id="numClientes">4</p>
+            </a>
+
+            <a href="resenas_admin.html" class="card">
+                <i class="fa-solid fa-star"></i>
+                <h3>Nuevas Reseñas</h3>
+                <p id="numResenas">8</p>
+            </a>
+
+        </section>
+
+        <section class="tabla-section">
+            <h2>Últimos Pedidos</h2>
+
+            <table class="tabla-admin">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Cliente</th>
+                        <th>Pedido</th>
+                        <th>Total</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaPedidos">
+                    <tr>
+                        <td>1</td>
+                        <td>Juan Pérez</td>
+                        <td>Hamburguesa + papas</td>
+                        <td>$11.00</td>
+                        <td><span class="estado entregado">Entregado</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Ana Godoy</td>
+                        <td>Parrillada familiar</td>
+                        <td>$32.50</td>
+                        <td><span class="estado proceso">En proceso</span></td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

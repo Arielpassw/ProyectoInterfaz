@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papu's Grill - Dashboard Cliente</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/dashboard_cliente.css">
+
+    <!-- Iconos Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- JS -->
+    <script src="js/script_cliente.js" defer></script>
+</head>
+
+<body class="dashboard-body">
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <img src="image/Papu's.png" alt="Papu's Grill" class="logo-sidebar">
+                <br>
+                <span class="sidebar-subtitle">Panel del cliente</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <button class="nav-link active" data-section="inicio" data-title="Inicio">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Inicio</span>
+                </button>
+
+                <button class="nav-link" data-section="pedidos" data-title="Mis pedidos">
+                    <i class="fa-solid fa-burger"></i>
+                    <span>Mis pedidos</span>
+                </button>
+
+                <button class="nav-link" data-section="reservas" data-title="Mis reservas">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>Mis reservas</span>
+                </button>
+
+                <button class="nav-link" data-section="perfil" data-title="Mi perfil">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Mi perfil</span>
+                </button>
+            </nav>
+
+            <button class="btn-logout" id="btnCerrarSesion">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Cerrar sesión</span>
+            </button>
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <div class="dashboard-main">
+
+            <!-- BARRA SUPERIOR -->
+            <header class="topbar">
+                <h1 id="tituloSeccion">Inicio</h1>
+
+                <div class="user-chip">
+                    <i class="fa-solid fa-user"></i>
+                    <div class="user-chip-textos">
+                        <span class="user-name" id="nombreUsuarioHeader">Cliente Papu</span>
+                        <span class="user-role">Cliente</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- CONTENIDO -->
+            <main class="dashboard-content">
+
+                <!-- SECCIÓN INICIO -->
+                <section id="inicio" class="seccion activa">
+                    <div class="panel bienvenida-panel">
+                        <div class="bienvenida-texto">
+                            <h2>Bienvenido a tu panel, <span id="nombreUsuarioInicio">Cliente Papu</span></h2>
+                            <p>
+                                Desde aquí puedes revisar tus pedidos, ver tus reservas y actualizar tus datos
+                                personales de forma rápida y sencilla.
+                            </p>
+                            <p class="texto-destacado">
+                                Gracias por elegir <strong>Papu's Grill</strong>. ¡Nos encanta verte de vuelta!
+                            </p>
+                        </div>
+                        <div class="bienvenida-imagen">
+                            <img src="image/papusfondo.jpg" alt="Papu's Grill">
+                        </div>
+                    </div>
+
+                    <div class="stats-grid">
+                        <article class="stat-card">
+                            <div class="stat-icon icon-pedidos">
+                                <i class="fa-solid fa-receipt"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-label">Pedidos realizados</span>
+                                <span class="stat-value" id="statTotalPedidos">0</span>
+                            </div>
+                        </article>
+
+                        <article class="stat-card">
+                            <div class="stat-icon icon-reservas">
+                                <i class="fa-solid fa-chair"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-label">Reservas activas</span>
+                                <span class="stat-value" id="statReservasActivas">0</span>
+                            </div>
+                        </article>
+
+                        <article class="stat-card">
+                            <div class="stat-icon icon-cupones">
+                                <i class="fa-solid fa-ticket"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-label">Cupones disponibles</span>
+                                <span class="stat-value" id="statCupones">1</span>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="panel panel-simple">
+                        <h3>Resumen rápido</h3>
+                        <p>
+                            En esta primera versión del dashboard estamos trabajando con datos simulados
+                            y almacenados en <strong>localStorage</strong>, perfecto para un proyecto académico.
+                        </p>
+                        <ul class="lista-ayuda">
+                            <li> Haz clic en <strong>Mis pedidos</strong> para ver tu historial.</li>
+                            <li> Ve a <strong>Mis reservas</strong> para crear o revisar una reserva.</li>
+                            <li> En <strong>Mi perfil</strong> puedes ver y editar tus datos básicos.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- SECCIÓN PEDIDOS -->
+                <section id="pedidos" class="seccion">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h2>Mis pedidos</h2>
+                            <p class="panel-subtitle">
+                                Aquí se muestran pedidos de ejemplo. Más adelante podrás conectarlo a tu backend.
+                            </p>
+                        </div>
+
+                        <div class="tabla-wrapper">
+                            <table class="tabla-basica">
+                                <thead>
+                                    <tr>
+                                        <th>#</th>
+                                        <th>Fecha</th>
+                                        <th>Detalle</th>
+                                        <th>Estado</th>
+                                        <th>Total</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="tbodyPedidos">
+                                    <!-- Llenado desde JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECCIÓN RESERVAS -->
+                <section id="reservas" class="seccion">
+                    <div class="panel-grid-reservas">
+                        <!-- Formulario -->
+                        <div class="panel">
+                            <div class="panel-header">
+                                <h2>Nueva reserva</h2>
+                                <p class="panel-subtitle">
+                                    Completa los campos y tu reserva se guardará localmente.
+                                </p>
+                            </div>
+
+                            <form id="formReserva" class="form-reserva">
+                                <div class="campo-form">
+                                    <label for="nombreReserva">Nombre</label>
+                                    <input type="text" id="nombreReserva" required>
+                                </div>
+
+                                <div class="campo-doble">
+                                    <div class="campo-form">
+                                        <label for="fechaReserva">Fecha</label>
+                                        <input type="date" id="fechaReserva" required>
+                                    </div>
+                                    <div class="campo-form">
+                                        <label for="horaReserva">Hora</label>
+                                        <input type="time" id="horaReserva" required>
+                                    </div>
+                                </div>
+
+                                <div class="campo-doble">
+                                    <div class="campo-form">
+                                        <label for="personasReserva">N° de personas</label>
+                                        <input type="number" id="personasReserva" min="1" value="2" required>
+                                    </div>
+                                    <div class="campo-form">
+                                        <label for="sucursalReserva">Sucursal</label>
+                                        <select id="sucursalReserva" required>
+                                            <option value="">Seleccione</option>
+                                            <option value="Matriz">Matriz</option>
+                                            <option value="Norte">Sucursal Norte</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="campo-form">
+                                    <label for="comentariosReserva">Comentario (opcional)</label>
+                                    <textarea id="comentariosReserva" rows="3"
+                                        placeholder="Anota si es cumpleaños, aniversario, etc."></textarea>
+                                </div>
+
+                                <button type="submit" class="btn-primario">
+                                    <i class="fa-solid fa-paper-plane"></i>
+                                    Guardar reserva
+                                </button>
+
+                                <p id="mensajeReserva" class="mensaje-estado"></p>
+                            </form>
+                        </div>
+
+                        <!-- Lista de reservas -->
+                        <div class="panel">
+                            <div class="panel-header">
+                                <h2>Mis reservas</h2>
+                                <p class="panel-subtitle">
+                                    Estas reservas se almacenan en <strong>localStorage</strong>.
+                                </p>
+                            </div>
+
+                            <div id="listaReservas" class="lista-reservas">
+                                <!-- Llenado desde JS -->
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECCIÓN PERFIL -->
+                <section id="perfil" class="seccion">
+                    <div class="panel perfil-panel">
+
+                        <div class="perfil-info">
+                            <h2>Mi perfil</h2>
+                            <p class="panel-subtitle">
+                                Información básica del cliente
+                            </p>
+
+                            <div class="perfil-datos">
+                                <div class="dato">
+                                    <span class="etiqueta">Nombre:</span>
+                                    <span id="perfilNombre">Cliente Papu</span>
+                                </div>
+                                <div class="dato">
+                                    <span class="etiqueta">Correo:</span>
+                                    <span id="perfilCorreo">cliente@papus.com</span>
+                                </div>
+                            </div>
+
+                            <h3>Editar datos personales </h3>
+                            <form id="formPerfil" class="form-perfil">
+                                <div class="campo-form">
+                                    <label for="inputNombrePerfil">Nombres</label>
+                                    <input type="text" id="inputNombrePerfil" required>
+                                </div>
+
+                                <div class="campo-form">
+                                    <label for="inputApellidoPerfil">Apellido</label>
+                                    <input type="text" id="inputApellidoPerfil" required>
+                                </div>
+
+                                <div class="campo-form">
+                                    <label for="inputTelefonoPerfil">Teléfono</label>
+                                    <input type="tel" id="inputTelefonoPerfil" required>
+                                </div>
+
+                                <div class="campo-form">
+                                    <label for="inputCorreoPerfil">Correo (solo lectura)</label>
+                                    <input type="email" id="inputCorreoPerfil" readonly>
+                                </div>
+
+                                <button type="submit" class="btn-primario">
+                                    <i class="fa-solid fa-floppy-disk"></i>
+                                    Guardar cambios
+                                </button>
+
+                                <p id="mensajePerfil" class="mensaje-estado"></p>
+                            </form>
+                        </div>
+
+                        <div class="perfil-imagen">
+                            <img src="image/parrillada_gourmet.jpg" alt="Parrillada Papu's">
+                        </div>
+                    </div>
+                </section>
+
+            </main>
+
+            <!-- FOOTER -->
+            <footer class="footer">
+                <div class="footer-contenido">
+                    <div>
+                        <h4>Papu's Grill</h4>
+                        <p>Sabores a la parrilla con toque casero.</p>
+                    </div>
+                    <div>
+                        <h4>Contacto</h4>
+                        <p>Tel: +593 99 513 9207</p>
+                        <p>Horarios: Lun - Sáb 12:30–22:00 • Dom 12:30–16:00</p>
+                    </div>
+                    <div>
+                        <h4>Síguenos</h4>
+                        <div class="social-icons">
+                            <img src="image/facebook.png" alt="Facebook">
+                            <img src="image/instagram.png" alt="Instagram">
+                        </div>
+                    </div>
+                    <div>
+                        <h4>Ubicanos</h4>
+                        <a href="https://maps.app.goo.gl/aK9GQbHCzVqjpVHq5">Ubicación</a>
+                    </div>
+                </div>
+                <p class="footer-copy">
+                    &copy; 2024 Papu's Grill. Todos los derechos reservados.
+                </p>
+            </footer>
+        </div>
+    </div>
+
+</body>
+
+</html>

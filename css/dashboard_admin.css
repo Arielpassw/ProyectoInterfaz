@@ -1,0 +1,238 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f2e9;
+    display: flex;
+}
+
+/* ------ SIDEBAR ------ */
+
+/* Enlaces dentro de la sidebar */
+.menu li a {
+    text-decoration: #fff;
+    color: #ffffffb7;
+    display: block;      
+    width: 100%;
+    height: 100%;
+}
+
+
+.sidebar {
+    width: 240px;
+    background: #c7ae85;
+    min-height: 100vh;
+    padding: 20px;
+    color: #fff;
+    position: fixed;
+}
+
+.logo-admin {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo-admin img {
+    width: 130px;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+}
+
+.menu li {
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    background: rgba(255, 255, 255, 0.14);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu li:hover,
+.menu li.active {
+    background: #8b6b3f;
+}
+
+.logout-btn {
+    margin-top: 40px;
+    width: 100%;
+    padding: 12px;
+    background: #8b3b3b;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #a94444;
+}
+
+/* ------ CONTENIDO ------ */
+.contenido {
+    margin-left: 260px;
+    padding: 30px;
+    width: 100%;
+}
+
+.admin-header h1 {
+    margin: 0;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    width: 200px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+.card i {
+    font-size: 26px;
+    margin-bottom: 10px;
+    color: #8b6b3f;
+}
+
+.tabla-section {
+    margin-top: 40px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+table th,
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.estado {
+    padding: 5px 10px;
+    border-radius: 8px;
+    color: #fff;
+}
+
+.entregado {
+    background: #2d8a2d;
+}
+
+.proceso {
+    background: #c58f1e;
+}
+
+
+.contenido, 
+.main-content {
+    margin-left: 260px;   
+    padding: 20px;
+}
+.estado {
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+
+.entregado {
+    background-color: #c8ffc8;
+    color: #0a7a0a;
+}
+
+.proceso {
+    background-color: #dbe9ff;
+    color: #0a3c7a;
+}
+
+.pendiente {
+    background-color: #fff4c2;
+    color: #7a620a;
+}
+
+.cancelado {
+    background-color: #ffcaca;
+    color: #7a0a0a;
+}
+
+.card {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ============================
+   RESPONSIVE PARA CELULARES
+   ============================ */
+@media (max-width: 768px) {
+
+    body {
+        flex-direction: column;
+    }
+
+    /* Sidebar se vuelve un menú inferior deslizable */
+    .sidebar {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        min-height: auto;
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+        background: #c7ae85;
+        z-index: 999;
+    }
+
+    .logo-admin {
+        display: none; /* Oculta el logo en celular */
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+        overflow-x: auto;     /* Scroll horizontal */
+        white-space: nowrap;
+        width: 100%;
+    }
+
+    .menu::-webkit-scrollbar {
+        display: none;
+    }
+
+    .menu li {
+        display: inline-block;
+        min-width: 90px;
+        padding: 10px;
+        text-align: center;
+    }
+
+    /* Contenido se mueve más arriba para no taparse con el menú */
+    .contenido {
+        margin-left: 0;
+        padding: 20px;
+        margin-bottom: 100px; 
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+}

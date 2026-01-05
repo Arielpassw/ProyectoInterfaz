@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Papu's Grill - Registro</title>
+  <script src="js/script_cliente.js"></script>
+
+  <!-- BOOTSTRAP (tema oscuro Darkly) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/darkly/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Enlace al CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Iconos Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+  <!--  ENCABEZADO  -->
+  <header>
+    <!-- Checkbox y botón hamburguesa -->
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-icon">
+      <i class="fa-solid fa-bars"></i>
+    </label>
+
+    <!-- LOGO -->
+    <div class="header-left">
+      <div class="logo">
+        <img src="image/Papu's.png" alt="Papu's Logo" width="180" height="80">
+      </div>
+    </div>
+
+    <!-- BOTÓN CASA (solo visible en escritorio) -->
+    <div class="boton_regresar">
+      <a href="index.html"><i class="fa-solid fa-house"></i></a>
+    </div>
+
+    <!-- MENÚ PRINCIPAL -->
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="pedidos.html">Pedidos</a></li>
+        <li><a href="reseña.html">Reseñas</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- REGISTER Section -->
+  <section class="login-section py-5">
+    <div class="container">
+      <div class="row justify-content-center align-items-center">
+        <div class="col-md-6 col-lg-5">
+
+          <div class="card shadow-lg border-0 rounded-4">
+            <div class="card-body p-4">
+
+              <div class="text-center mb-4">
+                <img src="image/Papu's.png" alt="Papu's Grill" width="120" class="mb-3">
+                <h3 class="fw-bold">Crear Cuenta</h3>
+                <p class="text-muted">Regístrate para continuar</p>
+              </div>
+
+              <form id="formRegistro">
+
+                <!-- Nombre -->
+                <div class="mb-3">
+                  <label class="form-label">Nombre completo</label>
+                  <div class="input-group">
+                    <span class="input-group-text">
+                      <i class="fa-solid fa-user"></i>
+                    </span>
+                    <input type="text" id="fullname" class="form-control" placeholder="Ingresa tu nombre completo"
+                      required>
+                  </div>
+                </div>
+
+                <!-- Email -->
+                <div class="mb-3">
+                  <label class="form-label">Correo electrónico</label>
+                  <div class="input-group">
+                    <span class="input-group-text">
+                      <i class="fa-solid fa-envelope"></i>
+                    </span>
+                    <input type="email" id="email" class="form-control" placeholder="correo@ejemplo.com" required>
+                  </div>
+                </div>
+
+                <!-- Password -->
+                <div class="mb-3">
+                  <label class="form-label">Contraseña</label>
+                  <div class="input-group">
+                    <span class="input-group-text">
+                      <i class="fa-solid fa-lock"></i>
+                    </span>
+                    <input type="password" id="password" class="form-control" placeholder="********" required>
+                  </div>
+                </div>
+
+                <!-- Confirm -->
+                <div class="mb-3">
+                  <label class="form-label">Confirmar contraseña</label>
+                  <div class="input-group">
+                    <span class="input-group-text">
+                      <i class="fa-solid fa-lock"></i>
+                    </span>
+                    <input type="password" id="confirm" class="form-control" placeholder="********" required>
+                  </div>
+                </div>
+
+                <!-- Botón -->
+                <button type="submit" class="btn btn-danger w-100 py-2 fw-semibold">
+                  <i class="fa-solid fa-user-plus me-2"></i>
+                  Registrarme
+                </button>
+
+                <!-- Links -->
+                <div class="text-center mt-4">
+                  <p class="mb-0">
+                    ¿Ya tienes una cuenta?
+                    <a href="login.html" class="link-warning fw-semibold">
+                      Inicia sesión
+                    </a>
+                  </p>
+                </div>
+
+              </form>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!--  PIE DE PÁGINA  -->
+  <footer class="footer">
+
+    <!-- LINEA DIVISORA  -->
+
+    <p>&copy; 2025 Papu's Grill. Todos los derechos reservados.</p>
+
+  </footer>
+
+  </main>
+</body>
+
+</html>

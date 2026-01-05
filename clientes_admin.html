@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papu's Grill - Clientes</title>
+
+    <link rel="stylesheet" href="css/dashboard_admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <script src="js/clientes_admin.js" defer></script>
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+<aside class="sidebar">
+    <div class="logo-admin">
+        <img src="image/Papu's.png" alt="Logo Papu's">
+        <h3  id="nombreSidebar">Administrador</h3>
+    </div>
+
+    <ul class="menu">
+        <li><a href="dashboard_admin.html"><i class="fa-solid fa-chart-line"></i> Dashboard</a></li>
+        <li><a href="pedidos_admin.html"><i class="fa-solid fa-burger"></i> Pedidos</a></li>
+        <li><a href="reservas_admin.html"><i class="fa-solid fa-calendar-check"></i> Reservas</a></li>
+        <li class="active"><a href="clientes_admin.html"><i class="fa-solid fa-users"></i> Clientes</a></li>
+        <li><a href="resenas_admin.html"><i class="fa-solid fa-star"></i> Reseñas</a></li>
+        <li><a href="configuracion_admin.html"><i class="fa-solid fa-gear"></i> Configuración</a></li>
+    </ul>
+
+    <button id="btnCerrarSesion" class="logout-btn">
+        <i class="fa-solid fa-right-from-bracket"></i> Cerrar sesión
+    </button>
+</aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <header class="admin-header">
+            <h1>Clientes</h1>
+        </header>
+
+        <!-- TABLA DE CLIENTES -->
+        <section class="tabla-section">
+            <h2>Lista de Clientes</h2>
+
+            <table class="tabla-admin">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Nombre</th>
+                        <th>Email</th>
+                        <th>Teléfono</th>
+                        <th>Pedidos Realizados</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaClientes">
+                    <!-- Clientes cargados con JS -->
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

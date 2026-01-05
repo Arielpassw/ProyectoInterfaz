@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papu's Grill</title>
+
+    <!-- Enlace al CSS -->
+    <link rel="stylesheet" href="css/dashboard_cliente.css">
+
+    <!-- Iconos Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Enlace a JavaScript -->
+    <script src="js/script_cliente.js" defer></script>
+
+</head>
+
+<body class="inicio">
+
+    <!-- ENCABEZADO -->
+    <header>
+        <!-- Checkbox y botón deben estar al mismo nivel que nav -->
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">
+            <i class="fa-solid fa-bars"></i>
+        </label>
+
+        <!-- LOGO -->
+        <div class="header-left">
+            <div class="logo">
+                <img src="image/Papu's.png" alt="Papu's Logo" width="180" height="80">
+            </div>
+        </div>
+
+        <!-- MENÚ PRINCIPAL -->
+        <nav class="main-nav">
+            <ul>
+                <li><a href="dashboard_cliente.html" onclick="mostrarSeccion('inicio')">Inicio</a></li>
+                <li><a href="pedidos.html" onclick="mostrarSeccion('menu')">Menú</a></li>
+                <li><a href="reservas.html" onclick="mostrarSeccion('reservas')">Reservas</a></li>
+                <li><a href="perfil_cliente.html" onclick="mostrarSeccion('perfil')">Mi Perfil</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="perfil" class="seccion">
+        <h1>Mi Perfil</h1>
+        <p>Nombre del cliente: <strong>Cliente Papu</strong></p>
+        <p>Correo: cliente@papus.com</p>
+    </section>
+
+    <!--  PIE DE PÁGINA  -->
+    <footer class="footer">
+        <div class="footer-text">
+
+            <div class="footer-redes">
+                <h3>Síguenos en Redes Sociales</h3>
+                <div class="social-icons">
+                    <img class="facebook" src="image/facebook.png" alt="Facebook">
+                    <img class="instagram" src="image/instagram.png" alt="Instagram">
+                </div>
+            </div>
+
+            <div class="Enlaces-rapidos">
+                <h3>Enlaces Rápidos</h3>
+                <a href="https://maps.app.goo.gl/aK9GQbHCzVqjpVHq5">Ubicación</a>
+            </div>
+
+            <div class="footer-section contact">
+                <h3>Llámanos</h3>
+                <span>+593 99 513 9207</span>
+                <p>Horarios de atención:<br>
+                    Lunes - Sábados: 12:30 pm - 22:00 pm<br>
+                    Domingos: 12:30 pm - 4:00 pm
+                </p>
+
+
+            </div>
+            <!-- LINEA DIVISORA  -->
+            <div class="footer-text2">
+                <p>&copy; 2024 Papu's Grill. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    </main>
+</body>
+
+</html>
